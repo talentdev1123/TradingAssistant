@@ -1,4 +1,4 @@
-import AuthProtection from "@/app/components/AuthProtection";
+import AuthProtection from "@/components/AuthProtection";
 
 export default function AdminLayout({
   children,

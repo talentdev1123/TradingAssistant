@@ -6,7 +6,7 @@ import { DashboardSidebar } from "@/components/dashboard/sidebar";
 import { Header } from "@/components/layout/header";
 import { useAuth } from "@/lib/context/auth-context";
 import { Footer } from "@/components/layout/footer";
-import AuthProtection from "@/app/components/AuthProtection";
+import AuthProtection from "@/components/AuthProtection";
 
 export default function AuthenticatedLayout({
   children,
